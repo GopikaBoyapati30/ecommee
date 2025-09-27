@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review Form</title>
+  <style>
+    /* General page styling */
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 20px;
+    }
+
+    /* Container styling */
+    .container {
+      background: #fff;
+      padding: 20px 30px;
+      max-width: 500px;
+      margin: 40px auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    /* Form labels and inputs */
+    label {
+      display: block;
+      font-weight: bold;
+      margin: 10px 0 6px;
+    }
+
+    input[type="text"],
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      outline: none;
+      font-size: 14px;
+      transition: border 0.3s ease;
+    }
+
+    input[type="text"]:focus,
+    textarea:focus {
+      border: 1px solid #4a90e2;
+    }
+
+    textarea {
+      resize: none;
+      height: 80px;
+    }
+
+    /* Button styling */
+    .button-52 {
+      background-color: #4a90e2;
+      color: #fff;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 14px;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .button-52:hover {
+      background-color: #357ABD;
+      transform: translateY(-2px);
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    /* Star rating styling */
+    .rate {
+      display: flex;
+      flex-direction: row-reverse;
+      justify-content: flex-start;
+      gap: 5px;
+    }
+
+    .rate input {
+      display: none;
+    }
+
+    .rate label {
+      font-size: 35px;
+      color: #ccc;
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+
+    .rate input:checked ~ label {
+      color: gold;
+    }
+
+    .rate label:hover,
+    .rate label:hover ~ label {
+      color: gold;
+    }
+  </style>
+</head>
+<body>
+  <a href="#"><button class="button-52">Go to home</button></a>
+
+  <div class="container">
+    <form method="POST">
+      <label>Review Title</label>
+      <input type="text" name="title"><br>
+
+      <label>Review Description</label>
+      <textarea name="review"></textarea><br>
+
+      <label>Rating</label>
+      <div class="rate">
+        <input type="radio" id="star5" name="rate" value="5" />
+        <label for="star5">★</label>
+
+        <input type="radio" id="star4" name="rate" value="4" />
+        <label for="star4">★</label>
+
+        <input type="radio" id="star3" name="rate" value="3" />
+        <label for="star3">★</label>
+
+        <input type="radio" id="star2" name="rate" value="2" />
+        <label for="star2">★</label>
+
+        <input type="radio" id="star1" name="rate" value="1" />
+        <label for="star1">★</label>
+      </div><br>
+
+      <center>
+        <button class="button-52" type="submit">Submit</button>
+      </center>
+    </form>
+  </div>
+</body>
+</html>
